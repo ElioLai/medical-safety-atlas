@@ -1,0 +1,17 @@
+{
+  "name": "390-en-trails",
+  "sha256": "de0d5b0f5b14b7654717c14c5b97996e8309cc2ced49fe0c054c9e6f9e9e75c6",
+  "journeys": 7,
+  "stops": 27,
+  "errors": [],
+  "outside": [],
+  "passed": true,
+  "captures": [
+    "390-en-trails-list.png",
+    "390-en-trails-stage.png",
+    "390-en-trails-review.png",
+    "390-en-trails-findings.png",
+    "390-en-trails-done.png"
+  ],
+  "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36"
+}

@@ -1,0 +1,8 @@
+# Retain verified working-tree bytes across operating systems.
+* -text
+*.png binary
+*.pdf binary
+vendor/** -diff linguist-vendored
+审阅/** -diff linguist-generated
+构建/** -diff linguist-generated
+web/** -diff linguist-generated

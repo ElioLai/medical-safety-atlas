@@ -1,0 +1,17 @@
+{
+  "name": "1366-zh-trails",
+  "sha256": "de0d5b0f5b14b7654717c14c5b97996e8309cc2ced49fe0c054c9e6f9e9e75c6",
+  "journeys": 7,
+  "stops": 27,
+  "errors": [],
+  "outside": [],
+  "passed": true,
+  "captures": [
+    "1366-zh-trails-list.png",
+    "1366-zh-trails-stage.png",
+    "1366-zh-trails-review.png",
+    "1366-zh-trails-findings.png",
+    "1366-zh-trails-done.png"
+  ],
+  "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36"
+}

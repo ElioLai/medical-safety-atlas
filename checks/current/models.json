@@ -1,0 +1,38 @@
+{
+  "sha256": "de0d5b0f5b14b7654717c14c5b97996e8309cc2ced49fe0c054c9e6f9e9e75c6",
+  "counts": {
+    "chapters": 17,
+    "topics": 108,
+    "interactive": 69,
+    "reading": 39,
+    "labs": 25,
+    "newCases": 45,
+    "newPrinciples": 45,
+    "newPredictions": 20,
+    "stateCount": 58220,
+    "byKey": {
+      "stability": 30800,
+      "pinch": 84,
+      "support": 175,
+      "impact": 672,
+      "wiring": 168,
+      "heat": 25389,
+      "ingress": 8,
+      "enclosure": 8,
+      "pressure": 90,
+      "sound": 56,
+      "light": 78,
+      "output": 364,
+      "alarm": 16,
+      "pems": 40,
+      "system": 16,
+      "emc": 196,
+      "scope": 12,
+      "plan": 16,
+      "label": 16,
+      "materials": 16
+    },
+    "journeys": 7,
+    "stops": 27
+  }
+}

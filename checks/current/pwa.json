@@ -1,0 +1,34 @@
+{
+  "sha256": "de0d5b0f5b14b7654717c14c5b97996e8309cc2ced49fe0c054c9e6f9e9e75c6",
+  "files": {
+    "index.html": "8c77c6030a2d16193479de5ff13f1bf6f7978b9dca16ef70f270f4812ccd880f",
+    "manifest.webmanifest": "abed0c7355de4c96c947ee2bcf5c29a006c0ab0ef0648ef8cfe00abe2429c652",
+    "sw.js": "9b8ccca576ca4521a5c46e89c957b7ed01b4bf3977a6aeb7e734b37c87fd5e9f",
+    "mark-192.png": "7bb11ca4c6e397154129a04867b331d911a35842a1eb03b63b70c1722d7c462c",
+    "mark-512.png": "1d0e505aec3243a5437164118e33f601cec0ea114386c9a406920665ad00e63d"
+  },
+  "served": [
+    "index.html",
+    "sw.js",
+    "index.html",
+    "mark-192.png",
+    "mark-512.png",
+    "manifest.webmanifest",
+    "manifest.webmanifest"
+  ],
+  "errors": [],
+  "outside": [],
+  "offline": [
+    "heat",
+    "stability",
+    "pcb"
+  ],
+  "passed": true,
+  "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+  "cached": [
+    "/atlas/index.html",
+    "/atlas/mark-192.png",
+    "/atlas/mark-512.png",
+    "/atlas/manifest.webmanifest"
+  ]
+}

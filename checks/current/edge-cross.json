@@ -1,0 +1,178 @@
+{
+  "sha256": "de0d5b0f5b14b7654717c14c5b97996e8309cc2ced49fe0c054c9e6f9e9e75c6",
+  "name": "edge",
+  "passed": true,
+  "measurements": {
+    "stability": {
+      "action": "slope",
+      "read": [
+        "2.06",
+        "-0.06"
+      ],
+      "changedPixels": 42723
+    },
+    "pinch": {
+      "action": "set-stop-1",
+      "read": [
+        "65 %",
+        "35 %"
+      ],
+      "changedPixels": 10407
+    },
+    "support": {
+      "action": "span",
+      "read": [
+        "1.5 ×",
+        "3.375 ×"
+      ],
+      "changedPixels": 18494
+    },
+    "impact": {
+      "action": "elapsed",
+      "read": [
+        "0 / 1.5",
+        "1.5 ×"
+      ],
+      "changedPixels": 22379
+    },
+    "wiring": {
+      "action": "motion",
+      "read": [
+        "0",
+        "接触裸边"
+      ],
+      "changedPixels": 6469
+    },
+    "heat": {
+      "action": "set-vent-1",
+      "read": [
+        "17.1 K",
+        "41.1 °C"
+      ],
+      "changedPixels": 18921
+    },
+    "ingress": {
+      "action": "set-tray-0",
+      "read": [
+        "板区",
+        "路径连通"
+      ],
+      "changedPixels": 7812
+    },
+    "enclosure": {
+      "action": "set-baffle-1",
+      "read": [
+        "挡片",
+        "待补"
+      ],
+      "changedPixels": 9599
+    },
+    "pressure": {
+      "action": "diameter",
+      "read": [
+        "2.25 ×",
+        "2.25 ×"
+      ],
+      "changedPixels": 42164
+    },
+    "sound": {
+      "action": "distance",
+      "read": [
+        "0.063 ×",
+        "仅直达"
+      ],
+      "changedPixels": 8608
+    },
+    "light": {
+      "action": "set-window-0",
+      "read": [
+        "0.5 / 0.25",
+        "被遮挡"
+      ],
+      "changedPixels": 3048
+    },
+    "output": {
+      "action": "set-indicator-1",
+      "read": [
+        "60 / 60",
+        "+10"
+      ],
+      "changedPixels": 1692
+    },
+    "alarm": {
+      "action": "set-screened-1",
+      "read": [
+        "是",
+        "已发出，受挡"
+      ],
+      "changedPixels": 8844
+    },
+    "pems": {
+      "action": "set-dropout-0",
+      "read": [
+        "52 / 52",
+        "0 周期",
+        "R1 已列出"
+      ],
+      "changedPixels": 2945
+    },
+    "system": {
+      "action": "set-supply-0",
+      "read": [
+        "A ✓　B –",
+        "缺少条件"
+      ],
+      "changedPixels": 2022
+    },
+    "emc": {
+      "action": "angle",
+      "read": [
+        "0 ×",
+        "0 ×"
+      ],
+      "changedPixels": 6312
+    },
+    "scope": {
+      "action": "set-particular-1",
+      "read": [
+        "查 1-8",
+        "逐项比对"
+      ],
+      "changedPixels": 3922
+    },
+    "plan": {
+      "action": "set-variant-1",
+      "read": [
+        "有差异",
+        "存在缺项"
+      ],
+      "changedPixels": 3998
+    },
+    "label": {
+      "action": "set-modeLabel-1",
+      "read": [
+        "一致",
+        "一致"
+      ],
+      "changedPixels": 591
+    },
+    "materials": {
+      "action": "set-formula-1",
+      "read": [
+        "组合不符",
+        "缺资料"
+      ],
+      "changedPixels": 6087
+    }
+  },
+  "outside": [],
+  "errors": [],
+  "captures": [
+    "edge-cross-stability.png",
+    "edge-cross-pinch.png",
+    "edge-cross-heat.png",
+    "edge-cross-light.png",
+    "edge-cross-emc.png"
+  ],
+  "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0"
+}

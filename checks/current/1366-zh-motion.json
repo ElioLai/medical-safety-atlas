@@ -1,0 +1,57 @@
+{
+  "name": "1366-zh-motion",
+  "passed": true,
+  "sha256": "de0d5b0f5b14b7654717c14c5b97996e8309cc2ced49fe0c054c9e6f9e9e75c6",
+  "errors": [],
+  "outside": [],
+  "sequences": [
+    "stability",
+    "pinch",
+    "support",
+    "impact",
+    "wiring",
+    "pressure",
+    "sound",
+    "light",
+    "output",
+    "pems",
+    "emc",
+    "heat"
+  ],
+  "thermal": [
+    [
+      0,
+      "0.0 K",
+      "24.0 °C"
+    ],
+    [
+      4,
+      "7.6 K",
+      "31.6 °C"
+    ],
+    [
+      10,
+      "11.0 K",
+      "35.0 °C"
+    ],
+    [
+      26,
+      "12.0 K",
+      "36.0 °C"
+    ],
+    [
+      0,
+      "0.0 K",
+      "24.0 °C"
+    ]
+  ],
+  "captures": [
+    "1366-zh-motion-stability.png",
+    "1366-zh-motion-impact.png",
+    "1366-zh-motion-wiring.png",
+    "1366-zh-motion-emc.png",
+    "1366-zh-motion-heat.png",
+    "1366-zh-motion-cooling.png"
+  ],
+  "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36"
+}
