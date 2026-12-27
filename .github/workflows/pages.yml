@@ -1,0 +1,67 @@
+name: 发布医疗安规实验室到 GitHub Pages
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/pages.yml'
+      - '构建/PWA/**'
+      - 'vendor/THREE-LICENSE.txt'
+      - 'LICENSE'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
+
+jobs:
+  package:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6.0.0
+      - name: Collect the reviewed web edition and its learning materials
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $files = @(
+              '构建/PWA/index.html'
+              '构建/PWA/manifest.webmanifest'
+              '构建/PWA/mark-192.png'
+              '构建/PWA/mark-512.png'
+              '构建/PWA/sw.js'
+              'vendor/THREE-LICENSE.txt'
+              'LICENSE'
+          )
+          New-Item -ItemType Directory -Path '_site' | Out-Null
+          foreach ($path in $files) {
+              $file = Get-Item -LiteralPath $path
+              if ($file.LinkType -or $file.PSIsContainer -or !$file.Length) { throw "Invalid site file $path" }
+              Copy-Item -LiteralPath $path -Destination '_site'
+          }
+      - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
+        with:
+          path: _site
+
+  deploy:
+    needs: package
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Publish to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1

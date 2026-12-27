@@ -1,8 +1,8 @@
 # Medical Safety Atlas · 医疗安规实验室 0.3
 
-[下载 ZIP](https://github.com/ElioLai/medical-safety-atlas/archive/refs/heads/main.zip) · [MIT 许可证](LICENSE) · [安规预览](checks/current/1366-zh-webgl-labs-stability-why.png)
+**[在线打开安规实验室](https://eliolai.github.io/medical-safety-atlas/)**
 
-解压后用浏览器打开 `审阅/index.html` 即可离线学习。
+[下载 ZIP](https://github.com/ElioLai/medical-safety-atlas/archive/refs/heads/main.zip) · [MIT 许可证](LICENSE) · [安规预览](checks/current/1366-zh-webgl-labs-stability-why.png)
 
 **双击 [审阅/index.html](审阅/index.html) 即可离线试学。** 只需这一个文件，无需安装、服务器或账号。默认进入推车稳定性。右上角可以切换中英文。所有模拟量均为教学假设，仅在主动点击标准链接时才会跳到外部网站。网页不访问设备接口。
 
@@ -36,17 +36,17 @@
 
 ## 按主题试学
 
-选下列链接可直达本地课页。若文档查看器不支持页面锚点，请在实验目录按名称选择。
+下列链接可直达在线实验。离线版可在实验目录里按名称选择。
 
 |类别|可打开的页面|建议对照|
 |---|---|---|
-|电气防护|[PCB](审阅/index.html#pcb) · [保护接地](审阅/index.html#pe) · [漏电流](审阅/index.html#leakage) · [MOOP 与 MOPP](审阅/index.html#mop) · [内部布线](审阅/index.html#wiring)|在哪个边界计量，哪一段发生变化，哪些对象缺资料。|
-|机械与结构|[推车](审阅/index.html#stability) · [夹挤](审阅/index.html#pinch) · [支撑](审阅/index.html#support) · [承压](审阅/index.html#pressure) · [声能](审阅/index.html#sound) · [机械冲击](审阅/index.html#impact)|区分支承与偏载、限位与护罩、弯矩与挠度、合力与强度、直达声与总声场、能量与损伤。|
-|温升与环境|[温升](审阅/index.html#heat) · [液体进入](审阅/index.html#ingress) · [防火外壳](审阅/index.html#enclosure) · [材料与清洁](审阅/index.html#materials)|数值和路径变化能说明什么，哪些仍需实物或资料评价。|
-|辐射与输出|[光辐射](审阅/index.html#light) · [输出控制](审阅/index.html#output) · [报警](审阅/index.html#alarm)|检查光路、显示来源和提示到达位置。|
-|故障与软件|[单一故障](审阅/index.html#sfc) · [过期数据](审阅/index.html#pems)|一个共同起因影响几处，显示值与最后有效样本相隔多久。|
-|系统与 EMC|[系统联动](审阅/index.html#system) · [磁场耦合](审阅/index.html#emc)|比较端点与组合可用性，查看姿态、面积和磁场变化率的影响。|
-|通用与标识|[标准范围](审阅/index.html#scope) · [试验策划](审阅/index.html#plan) · [分类标识](审阅/index.html#label)|版本、功能、样品及随附资料是否一致。|
+|电气防护|[PCB](https://eliolai.github.io/medical-safety-atlas/#pcb) · [保护接地](https://eliolai.github.io/medical-safety-atlas/#pe) · [漏电流](https://eliolai.github.io/medical-safety-atlas/#leakage) · [MOOP 与 MOPP](https://eliolai.github.io/medical-safety-atlas/#mop) · [内部布线](https://eliolai.github.io/medical-safety-atlas/#wiring)|在哪个边界计量，哪一段发生变化，哪些对象缺资料。|
+|机械与结构|[推车](https://eliolai.github.io/medical-safety-atlas/#stability) · [夹挤](https://eliolai.github.io/medical-safety-atlas/#pinch) · [支撑](https://eliolai.github.io/medical-safety-atlas/#support) · [承压](https://eliolai.github.io/medical-safety-atlas/#pressure) · [声能](https://eliolai.github.io/medical-safety-atlas/#sound) · [机械冲击](https://eliolai.github.io/medical-safety-atlas/#impact)|区分支承与偏载、限位与护罩、弯矩与挠度、合力与强度、直达声与总声场、能量与损伤。|
+|温升与环境|[温升](https://eliolai.github.io/medical-safety-atlas/#heat) · [液体进入](https://eliolai.github.io/medical-safety-atlas/#ingress) · [防火外壳](https://eliolai.github.io/medical-safety-atlas/#enclosure) · [材料与清洁](https://eliolai.github.io/medical-safety-atlas/#materials)|数值和路径变化能说明什么，哪些仍需实物或资料评价。|
+|辐射与输出|[光辐射](https://eliolai.github.io/medical-safety-atlas/#light) · [输出控制](https://eliolai.github.io/medical-safety-atlas/#output) · [报警](https://eliolai.github.io/medical-safety-atlas/#alarm)|检查光路、显示来源和提示到达位置。|
+|故障与软件|[单一故障](https://eliolai.github.io/medical-safety-atlas/#sfc) · [过期数据](https://eliolai.github.io/medical-safety-atlas/#pems)|一个共同起因影响几处，显示值与最后有效样本相隔多久。|
+|系统与 EMC|[系统联动](https://eliolai.github.io/medical-safety-atlas/#system) · [磁场耦合](https://eliolai.github.io/medical-safety-atlas/#emc)|比较端点与组合可用性，查看姿态、面积和磁场变化率的影响。|
+|通用与标识|[标准范围](https://eliolai.github.io/medical-safety-atlas/#scope) · [试验策划](https://eliolai.github.io/medical-safety-atlas/#plan) · [分类标识](https://eliolai.github.io/medical-safety-atlas/#label)|版本、功能、样品及随附资料是否一致。|
 
 ### 安全边界
 
@@ -60,7 +60,7 @@ IEC 60601-1 Ed. 3.2 是本页的章条索引。GB 9706.1—2020 修改采用 IEC
 - [studio.js](src/studio.js)、[parts.js](src/parts.js) 提供相机、点选、三维部件和路径。WebGL2 不可用时，SVG 降级绘制省略阴影与纹理文字，控件和读数保留。
 - [pcb.js](src/pcb.js)、[models.js](src/models.js) 保留初始五课。[workshop.js](src/workshop.js) 注册新课和受控比较。[mechanical.js](src/mechanical.js)、[temperature.js](src/temperature.js)、[emission.js](src/emission.js)、[systems.js](src/systems.js)、[general.js](src/general.js) 定义新增模型和参数。
 - [atlas.js](src/atlas.js)、[reading.js](src/reading.js) 提供条款地图和核对要点。[study.js](src/study.js)、[learningA.js](src/learningA.js)、[learningB.js](src/learningB.js)、[trails.js](src/trails.js) 提供分层学习与整机复核。
-- [build_pwa.py](build_pwa.py) 可选生成 [构建/PWA](构建/PWA/index.html) 静态文件。它的清单和缓存与单文件版分开。只在支持 Service Worker 的静态站点语境使用缓存，首次载入完成后再离线。本项目没有公网部署，没有向用户浏览器安装应用。
+- [build_pwa.py](build_pwa.py) 生成 [构建/PWA](构建/PWA/index.html) 静态文件。它的清单和缓存与单文件版分开。只在支持 Service Worker 的静态站点语境使用缓存，首次载入完成后再离线。
 - 浏览器测试另需 Python Playwright、Pillow、Chrome、Edge 与 Node.js。所有测试使用临时配置。运行以下命令时从项目目录进入 PowerShell 7，无需更改系统联网方式。
 
 ```pwsh
@@ -92,10 +92,16 @@ python -X utf8 -B checks/pwa.py
 
 按需展开、分层学习和轻量风格参考 Medical EMC Atlas v1.9.0。场景、程序化贴图、图标、问题和示例由本项目绘制与编写。没有复制其他项目的图像、界面代码、标准数据或客户资料。标准原件与仪器手册未随项目分发。
 
+## 在线使用与发布
+
+首次打开后等待离线缓存完成。更新时请关闭已打开的旧页面，再联网打开。
+
+更新课程后，请按上面的构建步骤重新生成 `构建/PWA` 目录。将更新后的网页文件提交到 `main` 后，[GitHub Pages 部署流程](https://github.com/ElioLai/medical-safety-atlas/actions/workflows/pages.yml) 会发布本站。
+
 ## 免费使用与二次开发
 
 项目原创代码、教学图示和配套文档采用 [MIT 许可证](LICENSE)。欢迎免费使用、Fork、修改和再分发。发布副本或实质性部分时，请一并保留版权和许可声明。第三方组件沿用各自许可证。引用的标准、手册、商标及外部资料归各自权利人所有。
 
 ## Quick start
 
-Explore 25 interactive safety scenes for medical electrical equipment. The models are for training only. [Download the ZIP](https://github.com/ElioLai/medical-safety-atlas/archive/refs/heads/main.zip), extract it and open `审阅/index.html` in a modern browser. No server or account is required. The original code and teaching materials are [MIT licensed](LICENSE). Third-party materials retain their own terms.
+[Open the interactive lab](https://eliolai.github.io/medical-safety-atlas/). Explore 25 interactive safety scenes for medical electrical equipment. The models are for training only. [Download the ZIP](https://github.com/ElioLai/medical-safety-atlas/archive/refs/heads/main.zip), extract it and open `审阅/index.html` in a modern browser. No server or account is required. The original code and teaching materials are [MIT licensed](LICENSE). Third-party materials retain their own terms.
