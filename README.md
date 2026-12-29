@@ -1,13 +1,15 @@
 # Medical Safety Atlas · 医疗安规实验室 0.3
 
 > [!IMPORTANT]
-> **个人和企业内部均可免费使用。** 可以用它开展收费业务，例如检测并交付报告。未经书面授权，禁止出售原版或改版、收取下载或使用费，或将其功能打包进付费产品或服务。免费分享时请保留署名、项目链接和[完整许可](LICENSE)。
+> **[MIT + Commons Clause 1.0](LICENSE)**
 >
-> **Free for personal and internal business use.** You may charge for your own work, such as testing and reports. Without written permission, you may not sell the original or modified versions, charge for downloads or access, or bundle their features into paid products or services. Keep attribution, the project URL and the [full license](LICENSE) when sharing for free.
+> 个人和企业均可免费使用、修改和分享。**禁止直接转售或换名出售**，也不得对价值全部或主要来自本软件功能的产品或服务收费。可以集成到有独立价值的商业产品中，前提是其价值并非全部或主要来自本软件。分发副本或实质性部分时，请保留版权声明和完整许可（含 Commons Clause）。
+>
+> Free to use, modify and share, including for internal business use. **No direct resale or rebranding for sale.** You may integrate this software into commercial products, but you may not charge for products or services whose value derives entirely or substantially from its functionality. Include the copyright and full license notices, including the Commons Clause, in copies or substantial portions.
 
 **[在线打开安规实验室](https://eliolai.github.io/medical-safety-atlas/)**
 
-[下载 ZIP](https://github.com/ElioLai/medical-safety-atlas/archive/refs/heads/main.zip) · [使用许可](LICENSE) · [安规预览](checks/current/1366-zh-webgl-labs-stability-why.png)
+[下载 ZIP](https://github.com/ElioLai/medical-safety-atlas/archive/refs/heads/main.zip) · [MIT + Commons Clause 1.0](LICENSE) · [安规预览](checks/current/1366-zh-webgl-labs-stability-why.png)
 
 **双击 [审阅/index.html](审阅/index.html) 即可离线试学。** 只需这一个文件，无需安装、服务器或账号。默认进入推车稳定性。右上角可以切换中英文。所有模拟量均为教学假设，仅在主动点击标准链接时才会跳到外部网站。网页不访问设备接口。
 
@@ -105,8 +107,8 @@ python -X utf8 -B checks/pwa.py
 
 ## 免费使用与二次开发
 
-本版本的原创代码、教学图示和配套文档适用[免费使用与禁止收费分发许可协议](LICENSE)。欢迎 Fork、修改和免费分享，发布修改版时请标明改动。第三方组件沿用各自许可证。引用的标准、手册、商标及外部资料归各自权利人所有。
+本版本的原创代码、教学图示和配套文档适用[MIT + Commons Clause 1.0](LICENSE)。第三方组件沿用各自许可证。引用的标准、手册、商标及外部资料归各自权利人所有。
 
 ## Quick start
 
-[Open the interactive lab](https://eliolai.github.io/medical-safety-atlas/). Explore 25 interactive safety scenes for medical electrical equipment. The models are for training only. [Download the ZIP](https://github.com/ElioLai/medical-safety-atlas/archive/refs/heads/main.zip), extract it and open `审阅/index.html` in a modern browser. No server or account is required. See the [terms for use and free redistribution](LICENSE). Third-party materials retain their own terms.
+[Open the interactive lab](https://eliolai.github.io/medical-safety-atlas/). Explore 25 interactive safety scenes for medical electrical equipment. The models are for training only. [Download the ZIP](https://github.com/ElioLai/medical-safety-atlas/archive/refs/heads/main.zip), extract it and open `审阅/index.html` in a modern browser. No server or account is required. See the [MIT + Commons Clause 1.0 terms](LICENSE). Third-party materials retain their own terms.
